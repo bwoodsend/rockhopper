@@ -9,9 +9,9 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest]
-        python-version: [3.8, '3.10', 3.12, 3.13-dev]
+        python-version: [3.8, '3.10', 3.12, 3.14-dev]
         include:
-          - os: ubuntu-20.04
+          - os: windows-latest
             python-version: 3.6
           - os: macos-latest
             python-version: 3.x
